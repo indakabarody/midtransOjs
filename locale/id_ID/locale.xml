@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE locale SYSTEM "../../../../../lib/pkp/dtd/locale.dtd">
+
+<!--
+  * plugins/paymethod/midtrans/locale/id_ID/locale.xml
+  *
+  * Copyright (c) 2026 Indaka Barody
+  * Distributed under the GNU GPL v3. For full terms see the file LICENSE.
+  *
+  * Localization strings for the id_ID (Bahasa Indonesia) locale.
+  -->
+
+<locale name="id_ID" full_name="Bahasa Indonesia">
+	<message key="plugins.paymethod.midtrans.displayName">Pembayaran Biaya Midtrans</message>
+	<message key="plugins.paymethod.midtrans.description">Pembayaran akan diproses menggunakan layanan payment gateway Midtrans Snap.</message>
+	<message key="plugins.paymethod.midtrans">Pembayaran Biaya Midtrans</message>
+	<message key="plugins.paymethod.midtrans.settings">Pengaturan Pembayaran Midtrans</message>
+	<message key="plugins.paymethod.midtrans.settings.sandboxMode">Mode Sandbox</message>
+	<message key="plugins.paymethod.midtrans.settings.sandboxMode.description">Aktifkan Mode Sandbox untuk menguji transaksi pada lingkungan Midtrans Sandbox sebelum menerima pembayaran langsung.</message>
+	<message key="plugins.paymethod.midtrans.settings.serverKey">Server Key</message>
+	<message key="plugins.paymethod.midtrans.settings.serverKey.description">Masukkan Server Key dari Dashboard Midtrans Anda (Settings &gt; Access Keys) yang sesuai dengan lingkungan aktif (Sandbox atau Production).</message>
+	<message key="plugins.paymethod.midtrans.settings.serverKey.required">Server Key Midtrans wajib diisi saat Pembayaran Biaya Midtrans dipilih.</message>
+	<message key="plugins.paymethod.midtrans.settings.expiryDuration">Masa Berlaku Transaksi (Menit)</message>
+	<message key="plugins.paymethod.midtrans.settings.expiryDuration.description">Tentukan berapa menit transaksi Midtrans yang belum dibayar tetap berlaku (1 hingga 43200 menit; bawaan 1440 atau 24 jam).</message>
+	<message key="plugins.paymethod.midtrans.settings.expiryDuration.invalid">Masa berlaku transaksi harus berupa bilangan bulat antara 1 hingga 43200 menit.</message>
+	<message key="plugins.paymethod.midtrans.settings.callbackUrl">URL Notifikasi Pembayaran</message>
+	<message key="plugins.paymethod.midtrans.settings.callbackUrl.description">Konfigurasikan URL berikut pada Dashboard Midtrans &gt; Settings &gt; Configuration &gt; Payment Notification URL (juga dikirim otomatis per jurnal melalui X-Override-Notification):</message>
+	<message key="plugins.paymethod.midtrans.settings.callbackUrl.copy">Salin</message>
+	<message key="plugins.paymethod.midtrans.settings.callbackUrl.copied">Tersalin!</message>
+	<message key="plugins.paymethod.midtrans.paymentComplete.title">Pembayaran Selesai</message>
+	<message key="plugins.paymethod.midtrans.paymentComplete.message">Pembayaran Anda telah diterima dan diproses melalui Midtrans.</message>
+	<message key="plugins.paymethod.midtrans.paymentPending.title">Pembayaran Menunggu Konfirmasi</message>
+	<message key="plugins.paymethod.midtrans.paymentPending.message">Pembayaran Anda saat ini menunggu konfirmasi dari Midtrans. Silakan selesaikan pembayaran sesuai instruksi yang diberikan; pesanan Anda akan diproses secara otomatis setelah pembayaran terkonfirmasi.</message>
+	<message key="plugins.paymethod.midtrans.paymentFailed.title">Pembayaran Gagal atau Kedaluwarsa</message>
+	<message key="plugins.paymethod.midtrans.paymentFailed.message">Pembayaran Anda tidak dapat diselesaikan, dibatalkan, atau telah kedaluwarsa. Silakan coba kembali atau hubungi manajer jurnal untuk bantuan.</message>
+	<message key="plugins.paymethod.midtrans.error">Terjadi kesalahan transaksi saat memproses pembayaran Midtrans Anda. Silakan hubungi manajer jurnal untuk informasi lebih lanjut.</message>
+	<message key="plugins.paymethod.midtrans.error.title">Kesalahan Pembayaran</message>
+	<message key="plugins.paymethod.midtrans.error.unsupportedCurrency">Midtrans Snap API tidak mendukung mata uang {$currency}. Mata uang yang didukung: {$supportedCurrencies}.</message>
+	<message key="plugins.paymethod.midtrans.error.invalidAmount">Nominal pembayaran tidak valid: {$amount}.</message>
+	<message key="plugins.paymethod.midtrans.error.missingContext">Tidak dapat menentukan konteks jurnal untuk pembayaran ini.</message>
+	<message key="plugins.paymethod.midtrans.error.invalidQueuedPayment">ID antrean pembayaran tidak valid atau tidak ditemukan: {$queuedPaymentId}.</message>
+	<message key="plugins.paymethod.midtrans.error.missingOrderId">Pengenal pesanan (order ID) Midtrans tidak ditemukan atau tidak valid.</message>
+	<message key="plugins.paymethod.midtrans.error.contextMismatch">Konteks pembayaran tidak sesuai dengan jurnal saat ini.</message>
+	<message key="plugins.paymethod.midtrans.error.currencyMismatch">Mata uang pembayaran tidak sesuai: diharapkan {$expected}, diterima {$received}.</message>
+	<message key="plugins.paymethod.midtrans.error.amountMismatch">Nominal pembayaran tidak sesuai: diharapkan {$expected}, diterima {$received}.</message>
+	<message key="plugins.paymethod.midtrans.error.invalidSignature">Signature key notifikasi Midtrans tidak valid atau tidak ditemukan.</message>
+	<message key="plugins.paymethod.midtrans.error.invalidCallbackRequest">Permintaan callback notifikasi Midtrans tidak valid atau tidak lengkap.</message>
+	<message key="plugins.paymethod.midtrans.error.userNotFound">Tidak dapat menemukan akun pengguna yang terkait dengan ID antrean pembayaran {$queuedPaymentId}.</message>
+	<message key="plugins.paymethod.midtrans.error.apiRequest">Permintaan API Midtrans gagal: {$message}</message>
+	<message key="plugins.paymethod.midtrans.error.invalidApiResponse">Menerima respons yang tidak valid atau tidak terduga dari Midtrans.</message>
+	<message key="plugins.paymethod.midtrans.error.missingRedirectUrl">Midtrans tidak mengembalikan URL halaman pembayaran Snap (status: {$status}).</message>
+	<message key="plugins.paymethod.midtrans.error.transactionException">Kesalahan transaksi Midtrans: {$message}</message>
+	<message key="plugins.paymethod.midtrans.error.callbackException">Kesalahan callback Midtrans: {$message}</message>
+	<message key="plugins.paymethod.midtrans.callback.ok">Notifikasi diproses.</message>
+	<message key="plugins.paymethod.midtrans.callback.nonPaidLog">Notifikasi Midtrans diterima dengan status belum lunas {$status} (fraud_status: {$fraudStatus}) untuk pesanan {$orderId}.</message>
+	<message key="plugins.paymethod.midtrans.settings.enabledPayments">Metode Pembayaran yang Diaktifkan</message>
+	<message key="plugins.paymethod.midtrans.settings.enabledPayments.description">Opsional: batasi metode pembayaran Midtrans Snap yang ditampilkan kepada pembayar (kosongkan semua untuk mengikuti pengaturan bawaan Dashboard Midtrans).</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.other_qris">QRIS</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.gopay">GoPay</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.shopeepay">ShopeePay</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.bca_va">Virtual Account BCA</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.bni_va">Virtual Account BNI</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.bri_va">Virtual Account BRI</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.echannel">Mandiri Bill / Virtual Account</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.permata_va">Virtual Account Permata</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.cimb_va">Virtual Account CIMB Niaga</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.credit_card">Kartu Kredit / Debit</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.alfamart">Alfamart</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.indomaret">Indomaret</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.akulaku">Akulaku</message>
+	<message key="plugins.paymethod.midtrans.paymentMethod.kredivo">Kredivo</message>
+</locale>

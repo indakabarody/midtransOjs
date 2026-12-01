@@ -1,0 +1,186 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MidtransPaymentPlugin 1.0.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01T09:25:00+07:00\n"
+"PO-Revision-Date: 2026-12-01T09:25:00+07:00\n"
+"Last-Translator: Indaka Barody\n"
+"Language-Team: English\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.paymethod.midtrans.displayName"
+msgstr "Midtrans Fee Payment"
+
+msgid "plugins.paymethod.midtrans.description"
+msgstr "Payments will be processed using the Midtrans Snap payment gateway service."
+
+msgid "plugins.paymethod.midtrans"
+msgstr "Midtrans Fee Payment"
+
+msgid "plugins.paymethod.midtrans.settings"
+msgstr "Midtrans Payment Settings"
+
+msgid "plugins.paymethod.midtrans.settings.sandboxMode"
+msgstr "Sandbox Mode"
+
+msgid "plugins.paymethod.midtrans.settings.sandboxMode.description"
+msgstr "Enable Sandbox Mode to test transactions against the Midtrans Sandbox environment before accepting live payments."
+
+msgid "plugins.paymethod.midtrans.settings.serverKey"
+msgstr "Server Key"
+
+msgid "plugins.paymethod.midtrans.settings.serverKey.description"
+msgstr "Enter the Server Key from your Midtrans Dashboard (Settings > Access Keys) matching your active environment (Sandbox or Production)."
+
+msgid "plugins.paymethod.midtrans.settings.serverKey.required"
+msgstr "A Midtrans Server Key is required when Midtrans Fee Payment is selected."
+
+msgid "plugins.paymethod.midtrans.settings.expiryDuration"
+msgstr "Transaction Expiry Duration (Minutes)"
+
+msgid "plugins.paymethod.midtrans.settings.expiryDuration.description"
+msgstr "Specify how many minutes an unpaid Midtrans transaction remains valid (1 to 43200 minutes; default is 1440, which equals 24 hours)."
+
+msgid "plugins.paymethod.midtrans.settings.expiryDuration.invalid"
+msgstr "The transaction expiry duration must be a whole number between 1 and 43200 minutes."
+
+msgid "plugins.paymethod.midtrans.settings.callbackUrl"
+msgstr "Payment Notification URL"
+
+msgid "plugins.paymethod.midtrans.settings.callbackUrl.description"
+msgstr "Configure the following URL under Midtrans Dashboard > Settings > Configuration > Payment Notification URL (also sent automatically per journal via X-Override-Notification):"
+
+msgid "plugins.paymethod.midtrans.settings.callbackUrl.copy"
+msgstr "Copy"
+
+msgid "plugins.paymethod.midtrans.settings.callbackUrl.copied"
+msgstr "Copied!"
+
+msgid "plugins.paymethod.midtrans.paymentComplete.title"
+msgstr "Payment Completed"
+
+msgid "plugins.paymethod.midtrans.paymentComplete.message"
+msgstr "Your payment has been received and processed via Midtrans."
+
+msgid "plugins.paymethod.midtrans.paymentPending.title"
+msgstr "Payment Pending"
+
+msgid "plugins.paymethod.midtrans.paymentPending.message"
+msgstr "Your payment is currently pending confirmation from Midtrans. Please complete your payment using the instructions provided; your order will be fulfilled automatically once payment is confirmed."
+
+msgid "plugins.paymethod.midtrans.paymentFailed.title"
+msgstr "Payment Failed or Expired"
+
+msgid "plugins.paymethod.midtrans.paymentFailed.message"
+msgstr "Your payment could not be completed, was cancelled, or has expired. Please try again or contact the journal manager for assistance."
+
+msgid "plugins.paymethod.midtrans.error"
+msgstr "A transaction error occurred while processing your Midtrans payment. Please contact the journal manager for details."
+
+msgid "plugins.paymethod.midtrans.error.title"
+msgstr "Payment Error"
+
+msgid "plugins.paymethod.midtrans.error.unsupportedCurrency"
+msgstr "Midtrans Snap API does not support currency {$currency}. Supported currencies: {$supportedCurrencies}."
+
+msgid "plugins.paymethod.midtrans.error.invalidAmount"
+msgstr "Invalid payment amount: {$amount}."
+
+msgid "plugins.paymethod.midtrans.error.missingContext"
+msgstr "Unable to determine the journal context for this payment."
+
+msgid "plugins.paymethod.midtrans.error.invalidQueuedPayment"
+msgstr "Invalid or unknown queued payment ID: {$queuedPaymentId}."
+
+msgid "plugins.paymethod.midtrans.error.missingOrderId"
+msgstr "Missing or invalid Midtrans order identifier."
+
+msgid "plugins.paymethod.midtrans.error.contextMismatch"
+msgstr "Payment context does not match the current journal."
+
+msgid "plugins.paymethod.midtrans.error.currencyMismatch"
+msgstr "Payment currency mismatch: expected {$expected}, received {$received}."
+
+msgid "plugins.paymethod.midtrans.error.amountMismatch"
+msgstr "Payment amount mismatch: expected {$expected}, received {$received}."
+
+msgid "plugins.paymethod.midtrans.error.invalidSignature"
+msgstr "Invalid or missing Midtrans notification signature key."
+
+msgid "plugins.paymethod.midtrans.error.invalidCallbackRequest"
+msgstr "Invalid or incomplete Midtrans notification callback request."
+
+msgid "plugins.paymethod.midtrans.error.userNotFound"
+msgstr "Unable to locate the user account associated with queued payment ID {$queuedPaymentId}."
+
+msgid "plugins.paymethod.midtrans.error.apiRequest"
+msgstr "Midtrans API request failed: {$message}"
+
+msgid "plugins.paymethod.midtrans.error.invalidApiResponse"
+msgstr "Received an invalid or unexpected response from Midtrans."
+
+msgid "plugins.paymethod.midtrans.error.missingRedirectUrl"
+msgstr "Midtrans did not return a Snap checkout redirect URL (status: {$status})."
+
+msgid "plugins.paymethod.midtrans.error.transactionException"
+msgstr "Midtrans transaction error: {$message}"
+
+msgid "plugins.paymethod.midtrans.error.callbackException"
+msgstr "Midtrans callback error: {$message}"
+
+msgid "plugins.paymethod.midtrans.callback.ok"
+msgstr "Notification processed."
+
+msgid "plugins.paymethod.midtrans.callback.nonPaidLog"
+msgstr "Midtrans notification received with non-paid status {$status} (fraud_status: {$fraudStatus}) for order {$orderId}."
+
+msgid "plugins.paymethod.midtrans.settings.enabledPayments"
+msgstr "Enabled Payment Methods"
+
+msgid "plugins.paymethod.midtrans.settings.enabledPayments.description"
+msgstr "Optionally restrict which Midtrans Snap payment methods are shown to payers (leave all unchecked to use your Midtrans Dashboard defaults)."
+
+msgid "plugins.paymethod.midtrans.paymentMethod.other_qris"
+msgstr "QRIS"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.gopay"
+msgstr "GoPay"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.shopeepay"
+msgstr "ShopeePay"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.bca_va"
+msgstr "BCA Virtual Account"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.bni_va"
+msgstr "BNI Virtual Account"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.bri_va"
+msgstr "BRI Virtual Account"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.echannel"
+msgstr "Mandiri Bill / Virtual Account"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.permata_va"
+msgstr "Permata Virtual Account"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.cimb_va"
+msgstr "CIMB Niaga Virtual Account"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.credit_card"
+msgstr "Credit / Debit Card"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.alfamart"
+msgstr "Alfamart"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.indomaret"
+msgstr "Indomaret"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.akulaku"
+msgstr "Akulaku"
+
+msgid "plugins.paymethod.midtrans.paymentMethod.kredivo"
+msgstr "Kredivo"
